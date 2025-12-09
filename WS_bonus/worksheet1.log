@@ -1,0 +1,16 @@
+ 1049  nano user/usertests.c
+ 1050  make qemu
+ 1051  brew install qemu
+ 1052  rm /Users/chloe/Library/Caches/Homebrew/downloads/023c9b1d4cedbd335a955dd3138278303971407358e31b33f89d5076959ff841--glib.rb.incomplete.
+ 1053  brew install qemu
+ 1054  ./grade-lab-util sleep
+ 1055  sudo rm -rf /Library/Developer/CommandLineTools
+ 1056  sudo xcode-select --install
+ 1057  brew install qemu
+ 1058  xcode-select -p
+ 1059  sudo xcode-select --switch path/to/Xcode.app
+ 1060  xcode-select --install
+ 1061  xcode-select -p
+ 1062  brew install qemu
+ 1063  make qemu
+ 1064  ./grade-lab-util sleep
