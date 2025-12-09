@@ -1,0 +1,16 @@
+ 1008  claude
+ 1009  mkdir cs1499
+ 1010  cd cs1499
+ 1011  git init
+ 1012  mkdir WS1
+ 1013  cd WS1
+ 1014  git remote add origin https://github.com/chloeknott/BonusWorkSheetOS149.git
+ 1015  git config --global user.email chloeknott@gmail.com
+ 1016  git config --global user.name chloeknott
+ 1017  mkdir WS_bonus
+ 1018  cd WS_bonus
+ 1019  git add
+ 1020  git add .
+ 1021  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1022  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1023  ls -latr
